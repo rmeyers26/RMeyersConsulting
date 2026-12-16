@@ -13,9 +13,13 @@ export default function RecentWins() {
       <div className="section-container relative z-10">
         <motion.div ref={ref} variants={variants} initial="hidden" animate={animate} className="mb-12">
           <SectionLabel>Results</SectionLabel>
-          <h2 className="text-xl font-bold text-ink font-sans mb-0">
+          <h2 className="text-xl font-bold text-ink font-sans mb-3">
             The work, measured.
           </h2>
+          {/* Says up front why there are no client names, so the stats read as real, not vague. */}
+          <p className="text-ink-2 text-base max-w-xl">
+            Recent client projects. Names are withheld for confidentiality; the numbers are from the finished work.
+          </p>
         </motion.div>
 
         <motion.div

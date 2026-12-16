@@ -7,7 +7,7 @@ export const services: Service[] = [
     title: 'Web Applications',
     tagline: 'Custom portals built for your team',
     description:
-      'Full-stack web apps tailored to your workflows — not generic SaaS that almost fits. We build tools your team actually wants to use.',
+      'Full-stack web apps tailored to your workflows — not generic SaaS that almost fits. I build tools your team actually wants to use.',
     deliverables: ['Custom UI/UX design', 'Authentication & roles', 'Database design', 'Hosting & deployment'],
     codeSnippet: `// Custom web app example
 export async function getTeamDashboard(userId: string) {

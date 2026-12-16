@@ -18,7 +18,7 @@ export default function ServicesOverview() {
         <motion.div ref={ref} variants={variants} initial="hidden" animate={animate} className="mb-12">
           <SectionLabel>Services</SectionLabel>
           <h2 className="text-xl font-bold text-ink font-sans mb-0">
-            We build what you actually need.
+            I build what you actually need.
           </h2>
         </motion.div>
 

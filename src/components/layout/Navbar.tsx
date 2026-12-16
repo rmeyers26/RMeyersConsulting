@@ -8,9 +8,9 @@ import { cn } from '@/lib/utils'
 import GlowButton from '@/components/ui/GlowButton'
 
 const navLinks = [
-  { href: '/#what-we-build', label: 'What We Build' },
+  { href: '/#what-we-build', label: 'What I Build' },
   { href: '/#results', label: 'Results' },
-  { href: '/#how-we-work', label: 'How We Work' },
+  { href: '/#how-we-work', label: 'How I Work' },
   { href: '/contact', label: 'Contact' },
 ]
 

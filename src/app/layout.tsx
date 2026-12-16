@@ -21,7 +21,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: 'RMeyers Consulting | Custom Software & Automation',
   description:
-    'We build custom software, automation, and technical solutions that help organizations simplify processes, organize data, and solve operational problems.',
+    'Richard Meyers builds custom software, automation, and integrations that help small and growing teams simplify processes, organize data, and solve operational problems.',
   keywords: ['custom software', 'automation', 'web apps', 'system integration', 'consulting', 'workflow automation'],
   openGraph: {
     title: 'RMeyers Consulting | Custom Software & Automation',

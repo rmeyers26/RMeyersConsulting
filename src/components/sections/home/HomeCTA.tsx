@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import GlowButton from '@/components/ui/GlowButton'
 import SectionLabel from '@/components/ui/SectionLabel'
 import { useScrollAnimation } from '@/hooks/useScrollAnimation'
+import { site } from '@/data/site'
 
 export default function HomeCTA() {
   const { ref, variants, animate } = useScrollAnimation()
@@ -23,15 +24,15 @@ export default function HomeCTA() {
             Ready to start?
           </h2>
           <p className="text-ink-2 text-lg mb-10">
-            Tell us what you&apos;re building. We&apos;ll take it from there.
+            Tell me what you&apos;re building. I&apos;ll take it from there.
           </p>
 
           <GlowButton href="/contact" variant="primary" size="lg">
             Get a Working Plan in 30 Min
           </GlowButton>
 
-          <p className="mt-8 text-xs text-ink-3">
-            We respond within 24 hours.
+          <p className="mt-8 text-sm text-ink-2">
+            I reply personally {site.responseTime}.
           </p>
         </motion.div>
       </div>

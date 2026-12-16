@@ -18,7 +18,7 @@ export default function ProcessPreview() {
             No surprises.
           </h2>
           <p className="text-ink-2 max-w-xl">
-            A clear process. You know what we&apos;re doing, and what comes next.
+            A clear process. You know what I&apos;m doing, and what comes next.
           </p>
         </motion.div>
 
@@ -103,7 +103,7 @@ export default function ProcessPreview() {
             href="/process"
             className="font-sans text-sm text-amber hover:text-amber-dim transition-colors"
           >
-            See Our Full Process →
+            See the Full Process →
           </Link>
         </div>
       </div>
