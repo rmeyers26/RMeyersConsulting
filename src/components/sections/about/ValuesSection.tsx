@@ -50,21 +50,29 @@ export default function ValuesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="rounded-xl border border-border bg-canvas overflow-hidden cursor-pointer group hover:border-amber/30 transition-all duration-300"
-              onClick={() => setOpenIdx(openIdx === i ? null : i)}
+              className="rounded-xl border border-border bg-canvas overflow-hidden group hover:border-amber/30 transition-all duration-300"
             >
-              <div className="flex items-center justify-between px-5 py-4">
+              {/* Real button: reachable by keyboard and announces open/closed state */}
+              <button
+                type="button"
+                onClick={() => setOpenIdx(openIdx === i ? null : i)}
+                aria-expanded={openIdx === i}
+                aria-controls={`value-panel-${i}`}
+                className="w-full flex items-center justify-between px-5 py-4 text-left rounded-xl cursor-pointer"
+              >
                 <span className="font-sans text-sm text-ink font-medium">
                   {v.comment}
                 </span>
                 <motion.span
+                  aria-hidden="true"
                   animate={{ rotate: openIdx === i ? 180 : 0 }}
                   className="text-ink-3 text-sm shrink-0 ml-3"
                 >
                   ▾
                 </motion.span>
-              </div>
+              </button>
 
+              <div id={`value-panel-${i}`}>
               <AnimatePresence>
                 {openIdx === i && (
                   <motion.div
@@ -80,6 +88,7 @@ export default function ValuesSection() {
                   </motion.div>
                 )}
               </AnimatePresence>
+              </div>
             </motion.div>
           ))}
         </div>

@@ -28,7 +28,7 @@ export default function HomeCTA() {
           </p>
 
           <GlowButton href="/contact" variant="primary" size="lg">
-            Get a Working Plan in 30 Min
+            {site.ctaLabel}
           </GlowButton>
 
           <p className="mt-8 text-sm text-ink-2">

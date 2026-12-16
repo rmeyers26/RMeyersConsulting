@@ -12,4 +12,6 @@ export const site = {
   ownerName: 'Richard Meyers',
   contactEmail: '',
   responseTime: 'within 24 hours',
+  // One call-to-action label used everywhere, so every button promises the same thing.
+  ctaLabel: 'Start a Conversation',
 }

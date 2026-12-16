@@ -24,9 +24,9 @@ const config: Config = {
         border:        '#DDD9D2',  // warm light gray border
         ink:           '#1C1917',  // warm near-black (headings, body)
         'ink-2':       '#57534E',  // medium warm gray (secondary text)
-        'ink-3':       '#A8A29E',  // light warm gray (placeholders, tertiary)
-        amber:         '#C8641A',  // primary accent
-        'amber-dim':   '#A8521A',  // hover state
+        'ink-3':       '#6B655F',  // tertiary text: 5.5:1 on canvas, 4.8:1 on surface-2 (passes AA)
+        amber:         '#A8521A',  // primary accent: 5.2:1 on canvas; white text on it 5.4:1 (passes AA)
+        'amber-dim':   '#8C4416',  // hover state (darker than amber)
         'amber-light': '#FDF0E6',  // backgrounds, chips
       },
       fontFamily: {
@@ -45,7 +45,7 @@ const config: Config = {
       boxShadow: {
         'card':       '0 1px 4px rgba(28,25,23,0.06), 0 4px 16px rgba(28,25,23,0.05)',
         'card-hover': '0 2px 8px rgba(28,25,23,0.08), 0 8px 24px rgba(28,25,23,0.08)',
-        'amber-sm':   '0 0 0 3px rgba(200,100,26,0.15)',
+        'amber-sm':   '0 0 0 3px rgba(168,82,26,0.15)',
       },
     },
   },
