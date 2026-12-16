@@ -8,7 +8,7 @@ export default function ServicesHero() {
     <section className="relative pt-32 pb-16 bg-canvas overflow-hidden">
       <div className="section-container relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >

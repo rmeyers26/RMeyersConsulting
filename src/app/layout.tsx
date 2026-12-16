@@ -3,6 +3,7 @@ import { Instrument_Serif } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
+import MotionProvider from '@/components/layout/MotionProvider'
 
 const instrumentSerif = Instrument_Serif({
   weight: '400',
@@ -38,10 +39,19 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={instrumentSerif.variable}>
+      <head>
+        {/* Scroll animations start content at opacity 0 and reveal it with JavaScript.
+            If JavaScript is off or fails, this makes sure nothing stays invisible. */}
+        <noscript>
+          <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+      </head>
       <body className="font-sans bg-canvas text-ink antialiased">
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <MotionProvider>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   )

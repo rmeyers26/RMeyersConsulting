@@ -8,7 +8,7 @@ export default function ProcessHero() {
     <section className="relative pt-32 pb-16 bg-canvas overflow-hidden">
       <div className="section-container relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
@@ -20,7 +20,7 @@ export default function ProcessHero() {
             No guesswork, no surprises. My process is designed to get you working software as fast as possible — without cutting corners you&apos;ll regret later.
           </p>
           <p className="text-xs text-ink-3 mt-4">
-            Click any step to expand details, timeline, and deliverables.
+            Open any step to see what it involves, what you get, and how long it takes.
           </p>
         </motion.div>
       </div>
