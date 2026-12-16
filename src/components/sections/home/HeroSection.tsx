@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import GlowButton from '@/components/ui/GlowButton'
+import Button from '@/components/ui/Button'
 import SectionLabel from '@/components/ui/SectionLabel'
 import { site } from '@/data/site'
 
@@ -24,9 +24,9 @@ export default function HeroSection() {
           <p className="text-ink-2 text-lg max-w-md mb-12">
             Built for your team. Not for the general case.
           </p>
-          <GlowButton href="/contact" variant="primary" size="lg">
+          <Button href="/contact" variant="primary" size="lg">
             {site.ctaLabel}
-          </GlowButton>
+          </Button>
           {/* Identity line: answers "who is behind this?" on the first screen. */}
           <p className="mt-10 text-sm text-ink-2 max-w-md">
             Built by{' '}

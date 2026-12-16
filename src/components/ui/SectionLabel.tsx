@@ -3,13 +3,11 @@ import { cn } from '@/lib/utils'
 interface SectionLabelProps {
   children: React.ReactNode
   className?: string
-  color?: 'cyan' | 'green'
 }
 
 export default function SectionLabel({
   children,
   className,
-  // color prop retained for backwards compatibility but no longer used
 }: SectionLabelProps) {
   return (
     <span

@@ -1,4 +1,4 @@
-import GlowButton from '@/components/ui/GlowButton'
+import Button from '@/components/ui/Button'
 
 export default function NotFound() {
   return (
@@ -11,9 +11,9 @@ export default function NotFound() {
         <p className="text-ink-2 mb-8">
           This route doesn&apos;t exist. Let&apos;s get you back on track.
         </p>
-        <GlowButton href="/" variant="primary">
+        <Button href="/" variant="primary">
           Back to Home
-        </GlowButton>
+        </Button>
       </div>
     </div>
   )

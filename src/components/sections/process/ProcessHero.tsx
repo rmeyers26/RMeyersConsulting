@@ -17,7 +17,7 @@ export default function ProcessHero() {
             How I Work
           </h1>
           <p className="text-ink-2 text-lg max-w-2xl">
-            No guesswork, no surprises. My process is designed to get you working software as fast as possible — without cutting corners you&apos;ll regret later.
+            A clear plan before any code, and progress you can see every week. My process is designed to get you working software as fast as possible — without cutting corners you&apos;ll regret later.
           </p>
           <p className="text-xs text-ink-3 mt-4">
             Open any step to see what it involves, what you get, and how long it takes.

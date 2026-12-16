@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import { cn } from '@/lib/utils'
-import GlowButton from '@/components/ui/GlowButton'
+import Button from '@/components/ui/Button'
 import { site } from '@/data/site'
 
 // Real pages, not home-page anchors: visitors can find About/Services/Process
@@ -90,9 +90,9 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <div className="hidden md:block">
-            <GlowButton href="/contact" variant="outline" size="sm">
+            <Button href="/contact" variant="outline" size="sm">
               {site.ctaLabel}
-            </GlowButton>
+            </Button>
           </div>
 
           {/* Mobile hamburger */}
@@ -153,9 +153,9 @@ export default function Navbar() {
               })}
             </nav>
             <div className="mt-8">
-              <GlowButton href="/contact" variant="primary" size="lg" className="w-full justify-center">
+              <Button href="/contact" variant="primary" size="lg" className="w-full justify-center">
                 {site.ctaLabel}
-              </GlowButton>
+              </Button>
             </div>
           </motion.div>
         )}

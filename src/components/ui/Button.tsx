@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
-interface GlowButtonProps {
+interface ButtonProps {
   children: React.ReactNode
   href?: string
   onClick?: () => void
@@ -12,7 +12,7 @@ interface GlowButtonProps {
   disabled?: boolean
 }
 
-export default function GlowButton({
+export default function Button({
   children,
   href,
   onClick,
@@ -21,7 +21,7 @@ export default function GlowButton({
   className,
   type = 'button',
   disabled = false,
-}: GlowButtonProps) {
+}: ButtonProps) {
   const base = cn(
     'inline-flex items-center justify-center font-sans font-medium rounded-lg transition-all duration-200 cursor-pointer select-none',
     size === 'sm' && 'text-xs px-4 py-2 gap-1.5',

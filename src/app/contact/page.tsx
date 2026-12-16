@@ -7,6 +7,8 @@ import { site } from '@/data/site'
 export const metadata: Metadata = {
   title: 'Contact | RMeyers Consulting',
   description: `Tell Richard Meyers about your project. He replies personally ${site.responseTime}.`,
+  openGraph: { title: 'Contact | RMeyers Consulting', description: `Tell Richard Meyers about your project. He replies personally ${site.responseTime}.`, url: '/contact', images: ['/opengraph-image'] },
+  alternates: { canonical: '/contact' },
 }
 
 // What happens after someone hits Send. Answering this lowers the risk of reaching out.

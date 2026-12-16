@@ -111,6 +111,8 @@ export default function ContactForm() {
           </div>
         )}
 
+        <p className="text-sm text-ink-2 mb-6">Fields marked * are required.</p>
+
         <div className="mb-6">
           <label htmlFor="name" className={labelClass}>Your Name *</label>
           <input
@@ -118,7 +120,8 @@ export default function ContactForm() {
             type="text"
             id="name"
             name="name"
-            placeholder="Jane Smith"
+            autoComplete="name"
+            placeholder="e.g. Jane Smith"
             disabled={isDisabled}
             className={inputClass}
           />
@@ -131,7 +134,8 @@ export default function ContactForm() {
             type="email"
             id="email"
             name="email"
-            placeholder="jane@company.com"
+            autoComplete="email"
+            placeholder="e.g. jane@company.com"
             disabled={isDisabled}
             className={inputClass}
           />
@@ -143,7 +147,8 @@ export default function ContactForm() {
             type="text"
             id="company"
             name="company"
-            placeholder="Acme Corp"
+            autoComplete="organization"
+            placeholder="e.g. Acme Corp"
             disabled={isDisabled}
             className={inputClass}
           />

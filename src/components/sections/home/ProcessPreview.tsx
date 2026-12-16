@@ -15,7 +15,7 @@ export default function ProcessPreview() {
         <motion.div ref={ref} variants={variants} initial="hidden" animate={animate} className="mb-12">
           <SectionLabel>Process</SectionLabel>
           <h2 className="text-xl font-bold text-ink font-sans mb-4">
-            No surprises.
+            A process you can follow.
           </h2>
           <p className="text-ink-2 max-w-xl">
             A clear process. You know what I&apos;m doing, and what comes next.
