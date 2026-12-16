@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import GlowButton from '@/components/ui/GlowButton'
+import Button from '@/components/ui/Button'
 import SectionLabel from '@/components/ui/SectionLabel'
 import { useScrollAnimation } from '@/hooks/useScrollAnimation'
 import { site } from '@/data/site'
@@ -27,9 +27,9 @@ export default function HomeCTA() {
             Tell me what you&apos;re building. I&apos;ll take it from there.
           </p>
 
-          <GlowButton href="/contact" variant="primary" size="lg">
+          <Button href="/contact" variant="primary" size="lg">
             {site.ctaLabel}
-          </GlowButton>
+          </Button>
 
           <p className="mt-8 text-sm text-ink-2">
             I reply personally {site.responseTime}.

@@ -5,7 +5,9 @@ import HomeCTA from '@/components/sections/home/HomeCTA'
 
 export const metadata: Metadata = {
   title: 'Process | RMeyers Consulting',
-  description: 'A clear 5-step process from discovery to ongoing support. No surprises, no scope creep — just working software.',
+  description: 'A clear 5-step process from discovery to ongoing support, with a written plan up front and working demos every week.',
+  openGraph: { title: 'Process | RMeyers Consulting', description: 'A clear 5-step process from discovery to ongoing support, with a written plan up front and working demos every week.', url: '/process', images: ['/opengraph-image'] },
+  alternates: { canonical: '/process' },
 }
 
 export default function ProcessPage() {

@@ -15,7 +15,7 @@ export const recentWins: WinCard[] = [
     headline: '4 tools unified into one flow',
     stat: '4',
     statLabel: 'systems connected',
-    detail: 'CRM, project management, invoicing, and Slack connected via a custom pipeline. Zero manual syncing, one source of truth for the whole team.',
+    detail: 'CRM, project management, invoicing, and Slack connected via a custom pipeline. No more manual syncing between tools, and one source of truth for the whole team.',
   },
   {
     icon: '👥',

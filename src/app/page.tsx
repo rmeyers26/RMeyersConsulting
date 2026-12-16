@@ -1,4 +1,3 @@
-import { Suspense } from 'react'
 import HeroSection from '@/components/sections/home/HeroSection'
 import ServicesOverview from '@/components/sections/home/ServicesOverview'
 import RecentWins from '@/components/sections/home/RecentWins'
@@ -8,9 +7,7 @@ import HomeCTA from '@/components/sections/home/HomeCTA'
 export default function Home() {
   return (
     <>
-      <Suspense>
-        <HeroSection />
-      </Suspense>
+      <HeroSection />
       <ServicesOverview />
       <RecentWins />
       <ProcessPreview />

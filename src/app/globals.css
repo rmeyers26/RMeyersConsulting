@@ -52,7 +52,7 @@
   ::-webkit-scrollbar-thumb:hover { background: #A8521A; }
 
   * {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/50 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-canvas;
   }
 }
 

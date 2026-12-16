@@ -1,7 +1,6 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import SectionLabel from '@/components/ui/SectionLabel'
 import ServiceCard from '@/components/cards/ServiceCard'
 import { services } from '@/data/services'
 import { staggerContainer } from '@/hooks/useScrollAnimation'
@@ -21,7 +20,9 @@ export default function ServiceGrid() {
           return (
             <div key={bucket.id}>
               <div className="mb-8">
-                <SectionLabel>{bucket.label}</SectionLabel>
+                <h2 className="font-sans text-xs tracking-widest uppercase text-amber font-medium mb-4">
+                  {bucket.label}
+                </h2>
                 <p className="text-ink-2 text-sm">{bucket.description}</p>
               </div>
 

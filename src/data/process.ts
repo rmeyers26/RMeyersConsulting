@@ -15,7 +15,7 @@ export const processSteps: ProcessStep[] = [
     title: 'Architect',
     subtitle: 'Design systems that match your operations',
     description:
-      'I design the full technical solution before writing a single line of code. This means no surprises mid-build, no scope creep, and a system you understand before I build it.',
+      'I design the full technical solution before writing a single line of code. You see and approve the plan before the build starts, and any change in scope is agreed before it is built.',
     deliverable: 'Technical spec + system diagram',
     duration: '3–7 days',
   },
@@ -24,7 +24,7 @@ export const processSteps: ProcessStep[] = [
     title: 'Build',
     subtitle: 'Rapid iteration, working demos weekly',
     description:
-      "I build in short cycles and show you working software every week — not a big reveal at the end. You see progress, give feedback, and I adjust. The final product won't surprise you.",
+      "I build in short cycles and show you working software every week — not a big reveal at the end. You see progress, give feedback, and I adjust, so the final product is something you've already seen take shape.",
     deliverable: 'Working software in weekly increments',
     duration: '2–6 weeks',
   },
