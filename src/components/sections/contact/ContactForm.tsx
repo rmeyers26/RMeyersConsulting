@@ -1,8 +1,8 @@
 
 'use client'
 
-import { useEffect, useMemo, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useMemo, useState } from 'react'
+import { site } from '@/data/site'
 
 function encodeNetlifyForm(data: Record<string, string>) {
   const params = new URLSearchParams()
@@ -17,17 +17,6 @@ const labelClass = 'block text-sm text-ink-2 mb-2'
 
 export default function ContactForm() {
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
-
-  const router = useRouter()
-
-  useEffect(() => {
-    if (status === 'success') {
-      const id = setTimeout(() => {
-        router.push('/')
-      }, 3500)
-      return () => clearTimeout(id)
-    }
-  }, [status, router])
 
   const isDisabled = useMemo(() => status === 'submitting' || status === 'success', [status])
 
@@ -85,7 +74,7 @@ export default function ContactForm() {
         netlify-honeypot="bot-field"
         action="/__forms.html"
         onSubmit={onSubmit}
-        className="max-w-lg mx-auto bg-surface border border-border rounded-xl p-6 sm:p-8"
+        className="w-full bg-surface border border-border rounded-xl p-6 sm:p-8"
       >
         <input type="hidden" name="form-name" value="contact" />
         <p className="hidden">
@@ -100,7 +89,7 @@ export default function ContactForm() {
             aria-live="polite"
             className="mb-6 px-4 py-3 rounded-lg border border-emerald-200 bg-emerald-50 text-emerald-700 text-sm"
           >
-            Thanks — your message was sent. We&apos;ll get back to you soon.
+            Thanks, your message is on its way to me. I&apos;ll reply {site.responseTime}.
           </div>
         )}
 
@@ -109,11 +98,18 @@ export default function ContactForm() {
             role="alert"
             className="mb-6 px-4 py-3 rounded-lg border border-red-200 bg-red-50 text-red-700 text-sm"
           >
-            Something went wrong sending your message. Please try again, or email us directly.
+            Your message didn&apos;t send. Everything you typed is still here, so please try again in a minute.
+            {site.contactEmail ? (
+              <>
+                {' '}Or email me at{' '}
+                <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-2">
+                  {site.contactEmail}
+                </a>
+                .
+              </>
+            ) : null}
           </div>
         )}
-
-        <h2 className="text-xl font-bold text-ink font-sans mb-8">Contact Us</h2>
 
         <div className="mb-6">
           <label htmlFor="name" className={labelClass}>Your Name *</label>
@@ -142,19 +138,19 @@ export default function ContactForm() {
         </div>
 
         <div className="mb-6">
-          <label htmlFor="company" className={labelClass}>Company</label>
+          <label htmlFor="company" className={labelClass}>Company (optional)</label>
           <input
             type="text"
             id="company"
             name="company"
-            placeholder="Acme Corp (optional)"
+            placeholder="Acme Corp"
             disabled={isDisabled}
             className={inputClass}
           />
         </div>
 
         <div className="mb-8">
-          <label htmlFor="message" className={labelClass}>Tell us about your project *</label>
+          <label htmlFor="message" className={labelClass}>Tell me about your project *</label>
           <textarea
             required
             id="message"

@@ -14,11 +14,11 @@ export default function ServicesHero() {
         >
           <SectionLabel>Services</SectionLabel>
           <h1 className="text-xl md:text-2xl font-bold text-ink font-sans mb-5">
-            What We Build
+            What I Build
           </h1>
           <p className="text-ink-2 text-lg max-w-2xl">
             Every service starts with understanding your actual workflow — not a generic template.
-            We design and build solutions that match how your team already operates.
+            I design and build solutions that match how your team already operates.
           </p>
         </motion.div>
       </div>

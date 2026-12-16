@@ -14,10 +14,10 @@ export default function ProcessHero() {
         >
           <SectionLabel>Process</SectionLabel>
           <h1 className="text-xl md:text-2xl font-bold text-ink font-sans mb-5">
-            How We Work
+            How I Work
           </h1>
           <p className="text-ink-2 text-lg max-w-2xl">
-            No guesswork, no surprises. Our process is designed to get you working software as fast as possible — without cutting corners you&apos;ll regret later.
+            No guesswork, no surprises. My process is designed to get you working software as fast as possible — without cutting corners you&apos;ll regret later.
           </p>
           <p className="text-xs text-ink-3 mt-4">
             Click any step to expand details, timeline, and deliverables.

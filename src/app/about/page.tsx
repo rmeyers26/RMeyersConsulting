@@ -5,7 +5,7 @@ import HomeCTA from '@/components/sections/home/HomeCTA'
 
 export const metadata: Metadata = {
   title: 'About | RMeyers Consulting',
-  description: 'We\'re builders who happen to consult. We build the exact tool you need, on the timeline that matters.',
+  description: 'Richard Meyers: 20+ years in enterprise contact-center and AI voice platforms, now building custom software and automation for small and growing teams.',
 }
 
 export default function AboutPage() {

@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import GlowButton from '@/components/ui/GlowButton'
 import SectionLabel from '@/components/ui/SectionLabel'
@@ -14,7 +15,7 @@ export default function HeroSection() {
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col items-center"
         >
-          <SectionLabel>Engineering Consulting</SectionLabel>
+          <SectionLabel>Custom Software &amp; Automation</SectionLabel>
           <h1 className="font-display font-normal text-ink text-2xl sm:text-3xl leading-[1.05] tracking-tight mb-8">
             Software that fits<br />
             how you work.
@@ -25,6 +26,14 @@ export default function HeroSection() {
           <GlowButton href="/contact" variant="primary" size="lg">
             Start a Project
           </GlowButton>
+          {/* Identity line: answers "who is behind this?" on the first screen. */}
+          <p className="mt-10 text-sm text-ink-2 max-w-md">
+            Built by{' '}
+            <Link href="/about" className="text-ink font-medium underline decoration-amber/60 underline-offset-4 hover:decoration-amber transition-colors">
+              Richard Meyers
+            </Link>
+            , with 20+ years in enterprise contact-center and AI voice platforms.
+          </p>
         </motion.div>
       </div>
     </section>

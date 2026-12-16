@@ -6,7 +6,7 @@ export const recentWins: WinCard[] = [
     category: 'Reporting Automation',
     headline: 'Weekly reports eliminated',
     stat: '8 hrs',
-    statLabel: '→ 30 min',
+    statLabel: '→ 30 min a week',
     detail: 'Manual report generation automated for a 12-person ops team. Data pulls, formatting, and distribution now happen automatically every Monday at 8am.',
   },
   {

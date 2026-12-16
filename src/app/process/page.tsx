@@ -4,7 +4,7 @@ import ProcessPipeline from '@/components/sections/process/ProcessPipeline'
 import HomeCTA from '@/components/sections/home/HomeCTA'
 
 export const metadata: Metadata = {
-  title: 'Our Process | RMeyers Consulting',
+  title: 'Process | RMeyers Consulting',
   description: 'A clear 5-step process from discovery to ongoing support. No surprises, no scope creep — just working software.',
 }
 
